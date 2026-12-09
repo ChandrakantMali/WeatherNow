@@ -5,6 +5,8 @@ forecast for any city, using the Open-Meteo API.
 
 **Live Demo:** https://weather-now-hazel.vercel.app
 
+![WeatherNow](screenshot.png)
+
 ## Features
 - Search any city in the world
 - Current temperature, feels-like, humidity and wind speed
